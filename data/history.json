@@ -519,6 +519,11 @@
       "date": "2026-12-10",
       "eur": null,
       "usd": null
+    },
+    {
+      "date": "2026-12-11",
+      "eur": null,
+      "usd": null
     }
   ],
   "me5-65": [
@@ -1039,6 +1044,11 @@
     },
     {
       "date": "2026-12-10",
+      "eur": null,
+      "usd": null
+    },
+    {
+      "date": "2026-12-11",
       "eur": null,
       "usd": null
     }
@@ -1966,6 +1976,11 @@
     },
     {
       "date": "2026-12-10",
+      "eur": 1.23,
+      "usd": 1.34
+    },
+    {
+      "date": "2026-12-11",
       "eur": 1.23,
       "usd": 1.34
     }
@@ -3027,6 +3042,11 @@
       "date": "2026-12-10",
       "eur": null,
       "usd": null
+    },
+    {
+      "date": "2026-12-11",
+      "eur": null,
+      "usd": null
     }
   ],
   "me5-111": [
@@ -3559,6 +3579,11 @@
       "date": "2026-12-10",
       "eur": null,
       "usd": null
+    },
+    {
+      "date": "2026-12-11",
+      "eur": null,
+      "usd": null
     }
   ],
   "me5-98": [
@@ -4076,6 +4101,11 @@
       "date": "2026-12-10",
       "eur": null,
       "usd": null
+    },
+    {
+      "date": "2026-12-11",
+      "eur": null,
+      "usd": null
     }
   ],
   "me5-92": [
@@ -4591,6 +4621,11 @@
     },
     {
       "date": "2026-12-10",
+      "eur": null,
+      "usd": null
+    },
+    {
+      "date": "2026-12-11",
       "eur": null,
       "usd": null
     }
@@ -5135,6 +5170,11 @@
       "date": "2026-12-10",
       "eur": null,
       "usd": null
+    },
+    {
+      "date": "2026-12-11",
+      "eur": null,
+      "usd": null
     }
   ],
   "me5-97": [
@@ -5650,6 +5690,11 @@
     },
     {
       "date": "2026-12-10",
+      "eur": null,
+      "usd": null
+    },
+    {
+      "date": "2026-12-11",
       "eur": null,
       "usd": null
     }
@@ -6189,6 +6234,11 @@
       "date": "2026-12-10",
       "eur": null,
       "usd": null
+    },
+    {
+      "date": "2026-12-11",
+      "eur": null,
+      "usd": null
     }
   ],
   "me5-45": [
@@ -6721,6 +6771,11 @@
       "date": "2026-12-09",
       "eur": null,
       "usd": null
+    },
+    {
+      "date": "2026-12-11",
+      "eur": null,
+      "usd": null
     }
   ],
   "me5-4": [
@@ -7206,6 +7261,11 @@
     },
     {
       "date": "2026-12-09",
+      "eur": null,
+      "usd": null
+    },
+    {
+      "date": "2026-12-11",
       "eur": null,
       "usd": null
     }
@@ -7743,6 +7803,11 @@
     },
     {
       "date": "2026-12-10",
+      "eur": null,
+      "usd": null
+    },
+    {
+      "date": "2026-12-11",
       "eur": null,
       "usd": null
     }
