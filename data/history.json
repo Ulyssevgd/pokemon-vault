@@ -2835,6 +2835,11 @@
       "date": "2026-12-31",
       "eur": null,
       "usd": null
+    },
+    {
+      "date": "2027-01-01",
+      "eur": null,
+      "usd": null
     }
   ],
   "me5-8": [
@@ -3477,6 +3482,11 @@
       "date": "2026-12-31",
       "eur": null,
       "usd": null
+    },
+    {
+      "date": "2027-01-01",
+      "eur": null,
+      "usd": null
     }
   ],
   "me5-111": [
@@ -4099,6 +4109,11 @@
       "date": "2026-12-31",
       "eur": null,
       "usd": null
+    },
+    {
+      "date": "2027-01-01",
+      "eur": null,
+      "usd": null
     }
   ],
   "me5-98": [
@@ -4704,6 +4719,11 @@
     },
     {
       "date": "2026-12-31",
+      "eur": null,
+      "usd": null
+    },
+    {
+      "date": "2027-01-01",
       "eur": null,
       "usd": null
     }
@@ -5316,6 +5336,11 @@
     },
     {
       "date": "2026-12-31",
+      "eur": null,
+      "usd": null
+    },
+    {
+      "date": "2027-01-01",
       "eur": null,
       "usd": null
     }
@@ -5950,6 +5975,11 @@
       "date": "2026-12-31",
       "eur": null,
       "usd": null
+    },
+    {
+      "date": "2027-01-01",
+      "eur": null,
+      "usd": null
     }
   ],
   "me5-97": [
@@ -6565,6 +6595,11 @@
     },
     {
       "date": "2026-12-31",
+      "eur": null,
+      "usd": null
+    },
+    {
+      "date": "2027-01-01",
       "eur": null,
       "usd": null
     }
@@ -7194,6 +7229,11 @@
       "date": "2026-12-31",
       "eur": null,
       "usd": null
+    },
+    {
+      "date": "2027-01-01",
+      "eur": null,
+      "usd": null
     }
   ],
   "me5-45": [
@@ -7816,6 +7856,11 @@
       "date": "2026-12-31",
       "eur": null,
       "usd": null
+    },
+    {
+      "date": "2027-01-01",
+      "eur": null,
+      "usd": null
     }
   ],
   "me5-4": [
@@ -8401,6 +8446,11 @@
     },
     {
       "date": "2026-12-31",
+      "eur": null,
+      "usd": null
+    },
+    {
+      "date": "2027-01-01",
       "eur": null,
       "usd": null
     }
